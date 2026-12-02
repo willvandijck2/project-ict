@@ -1,0 +1,28 @@
+﻿<Window x:Class="Demo_COM_port_5.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Demo_COM_port_5"
+        mc:Ignorable="d"
+        Title="Receive text on the SerialPort" SizeToContent="Height" Width="600"
+        FontSize="24" Closing="Window_Closing">
+    <StackPanel Margin="10">
+        <GroupBox Header="Select COM-port">
+            <ComboBox Name="cbxComPorts" Margin="10"
+                      SelectionChanged="cbxComPorts_SelectionChanged"></ComboBox>
+        </GroupBox>
+        <GroupBox Header="level: ">
+            <Label Name="lbllevel" Margin="10">...</Label>
+        </GroupBox>
+        <GroupBox Header="points: ">
+            <Label Name="lblReceivedData" Margin="10">...</Label>
+        </GroupBox>
+        <GroupBox Header="lives: ">
+            <Label Name="lbllives" Margin="10">...</Label>
+        </GroupBox>
+        <GroupBox Header="highscore: ">
+            <Label Name="lblHighscore" Margin="10">...</Label>
+        </GroupBox>
+    </StackPanel>
+</Window>
