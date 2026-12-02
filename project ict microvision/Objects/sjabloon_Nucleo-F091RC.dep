@@ -1,0 +1,60 @@
+Dependencies for Project 'sjabloon', Target 'Nucleo-F091RC': (DO NOT MODIFY !)
+CompilerVersion: 6240000::V6.24::ARMCLANG
+F (.\ad.c)(0x6ADA1E7D)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier-I./RTE/_Nucleo-F091RC-IC:/Users/willv/AppData/Local/Arm/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IC:/Users/willv/AppData/Local/Arm/Packs/Keil/STM32F0xx_DFP/2.0.0/Drivers/CMSIS/Device/ST/STM32F0xx/Include-D__UVISION_VERSION="543" -DSTM32F091xC -D_RTE_-o ./objects/ad.o -MMD)
+I (C:\Users\willv\AppData\Local\Arm\Packs\Keil\STM32F0xx_DFP\2.0.0\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f091xc.h)(0x6ADA1B9B)
+I (C:\Users\willv\AppData\Local\Arm\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm0.h)(0x6ABCAE61)
+I (C:\Users\willv\AppData\Local\Arm\Packs\Keil\STM32F0xx_DFP\2.0.0\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6ADA1B9B)
+I (ad.h)(0x6ADA1E7D)
+F (.\buttons.c)(0x6ADA1E7D)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier-I./RTE/_Nucleo-F091RC-IC:/Users/willv/AppData/Local/Arm/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IC:/Users/willv/AppData/Local/Arm/Packs/Keil/STM32F0xx_DFP/2.0.0/Drivers/CMSIS/Device/ST/STM32F0xx/Include-D__UVISION_VERSION="543" -DSTM32F091xC -D_RTE_-o ./objects/buttons.o -MMD)
+I (C:\Users\willv\AppData\Local\Arm\Packs\Keil\STM32F0xx_DFP\2.0.0\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f091xc.h)(0x6ADA1B9B)
+I (C:\Users\willv\AppData\Local\Arm\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm0.h)(0x6ABCAE61)
+I (C:\Users\willv\AppData\Local\Arm\Packs\Keil\STM32F0xx_DFP\2.0.0\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6ADA1B9B)
+I (buttons.h)(0x6ADA1E7D)
+F (.\leds.c)(0x6ADA1E7D)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier-I./RTE/_Nucleo-F091RC-IC:/Users/willv/AppData/Local/Arm/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IC:/Users/willv/AppData/Local/Arm/Packs/Keil/STM32F0xx_DFP/2.0.0/Drivers/CMSIS/Device/ST/STM32F0xx/Include-D__UVISION_VERSION="543" -DSTM32F091xC -D_RTE_-o ./objects/leds.o -MMD)
+I (C:\Users\willv\AppData\Local\Arm\Packs\Keil\STM32F0xx_DFP\2.0.0\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f091xc.h)(0x6ADA1B9B)
+I (C:\Users\willv\AppData\Local\Arm\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm0.h)(0x6ABCAE61)
+I (C:\Users\willv\AppData\Local\Arm\Packs\Keil\STM32F0xx_DFP\2.0.0\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6ADA1B9B)
+I (leds.h)(0x6ADA1E7D)
+I (main.h)(0x6ADA1E7D)
+F (.\main.c)(0x6B104388)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier-I./RTE/_Nucleo-F091RC-IC:/Users/willv/AppData/Local/Arm/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IC:/Users/willv/AppData/Local/Arm/Packs/Keil/STM32F0xx_DFP/2.0.0/Drivers/CMSIS/Device/ST/STM32F0xx/Include-D__UVISION_VERSION="543" -DSTM32F091xC -D_RTE_-o ./objects/main.o -MMD)
+I (C:\Users\willv\AppData\Local\Arm\Packs\Keil\STM32F0xx_DFP\2.0.0\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f091xc.h)(0x6ADA1B9B)
+I (C:\Users\willv\AppData\Local\Arm\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm0.h)(0x6ABCAE61)
+I (C:\Users\willv\AppData\Local\Arm\Packs\Keil\STM32F0xx_DFP\2.0.0\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6ADA1B9B)
+I (leds.h)(0x6ADA1E7D)
+I (buttons.h)(0x6ADA1E7D)
+I (usart2.h)(0x6ADA1E7D)
+I (ad.h)(0x6ADA1E7D)
+I (main.h)(0x6ADA1E7D)
+I (oled.h)(0x6B08397D)
+I (i2c1.h)(0x6B083987)
+F (.\usart2.c)(0x6ADA1E7D)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier-I./RTE/_Nucleo-F091RC-IC:/Users/willv/AppData/Local/Arm/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IC:/Users/willv/AppData/Local/Arm/Packs/Keil/STM32F0xx_DFP/2.0.0/Drivers/CMSIS/Device/ST/STM32F0xx/Include-D__UVISION_VERSION="543" -DSTM32F091xC -D_RTE_-o ./objects/usart2.o -MMD)
+I (C:\Users\willv\AppData\Local\Arm\Packs\Keil\STM32F0xx_DFP\2.0.0\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f091xc.h)(0x6ADA1B9B)
+I (C:\Users\willv\AppData\Local\Arm\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm0.h)(0x6ABCAE61)
+I (C:\Users\willv\AppData\Local\Arm\Packs\Keil\STM32F0xx_DFP\2.0.0\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6ADA1B9B)
+I (usart2.h)(0x6ADA1E7D)
+F (.\i2c1.c)(0x6B083984)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier-I./RTE/_Nucleo-F091RC-IC:/Users/willv/AppData/Local/Arm/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IC:/Users/willv/AppData/Local/Arm/Packs/Keil/STM32F0xx_DFP/2.0.0/Drivers/CMSIS/Device/ST/STM32F0xx/Include-D__UVISION_VERSION="543" -DSTM32F091xC -D_RTE_-o ./objects/i2c1.o -MMD)
+I (C:\Users\willv\AppData\Local\Arm\Packs\Keil\STM32F0xx_DFP\2.0.0\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f091xc.h)(0x6ADA1B9B)
+I (C:\Users\willv\AppData\Local\Arm\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm0.h)(0x6ABCAE61)
+I (C:\Users\willv\AppData\Local\Arm\Packs\Keil\STM32F0xx_DFP\2.0.0\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6ADA1B9B)
+I (i2c1.h)(0x6B083987)
+F (.\oled.c)(0x6B0AAD5D)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier-I./RTE/_Nucleo-F091RC-IC:/Users/willv/AppData/Local/Arm/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IC:/Users/willv/AppData/Local/Arm/Packs/Keil/STM32F0xx_DFP/2.0.0/Drivers/CMSIS/Device/ST/STM32F0xx/Include-D__UVISION_VERSION="543" -DSTM32F091xC -D_RTE_-o ./objects/oled.o -MMD)
+I (C:\Users\willv\AppData\Local\Arm\Packs\Keil\STM32F0xx_DFP\2.0.0\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f091xc.h)(0x6ADA1B9B)
+I (C:\Users\willv\AppData\Local\Arm\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm0.h)(0x6ABCAE61)
+I (C:\Users\willv\AppData\Local\Arm\Packs\Keil\STM32F0xx_DFP\2.0.0\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6ADA1B9B)
+I (oled.h)(0x6B08397D)
+I (i2c1.h)(0x6B083987)
+I (font6x8.h)(0x6B083B39)
+F (.\font6x8.h)(0x6B083B39)()
+F (.\i2c1.h)(0x6B083987)()
+F (.\oled.h)(0x6B08397D)()
+F (.\ad.h)(0x6ADA1E7D)()
+F (.\buttons.h)(0x6ADA1E7D)()
+F (.\leds.h)(0x6ADA1E7D)()
+F (.\main.h)(0x6ADA1E7D)()
+F (.\usart2.h)(0x6ADA1E7D)()
+F (RTE/Device/STM32F091RCTx/startup_stm32f091xc.s)(0x6ADA1E7D)(--target=arm-arm-none-eabi -mcpu=cortex-m0 -masm=auto  -Wa,armasm,--diag_suppress=A1950W -c-gdwarf-4 -Wa,armasm,--pd,"__EVAL SETA 1"-I./RTE/_Nucleo-F091RC-IC:/Users/willv/AppData/Local/Arm/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IC:/Users/willv/AppData/Local/Arm/Packs/Keil/STM32F0xx_DFP/2.0.0/Drivers/CMSIS/Device/ST/STM32F0xx/Include-Wa,armasm,--pd,"__UVISION_VERSION SETA 543" -Wa,armasm,--pd,"STM32F091xC SETA 1" -Wa,armasm,--pd,"_RTE_ SETA 1"-o ./objects/startup_stm32f091xc.o)
+F (RTE/Device/STM32F091RCTx/system_stm32f0xx.c)(0x6ADA1E7D)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier-I./RTE/_Nucleo-F091RC-IC:/Users/willv/AppData/Local/Arm/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IC:/Users/willv/AppData/Local/Arm/Packs/Keil/STM32F0xx_DFP/2.0.0/Drivers/CMSIS/Device/ST/STM32F0xx/Include-D__UVISION_VERSION="543" -DSTM32F091xC -D_RTE_-o ./objects/system_stm32f0xx.o -MMD)
+I (C:\Users\willv\AppData\Local\Arm\Packs\Keil\STM32F0xx_DFP\2.0.0\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f0xx.h)(0x6ADA1B9B)
+I (C:\Users\willv\AppData\Local\Arm\Packs\Keil\STM32F0xx_DFP\2.0.0\Drivers\CMSIS\Device\ST\STM32F0xx\Include\stm32f091xc.h)(0x6ADA1B9B)
+I (C:\Users\willv\AppData\Local\Arm\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm0.h)(0x6ABCAE61)
+I (C:\Users\willv\AppData\Local\Arm\Packs\Keil\STM32F0xx_DFP\2.0.0\Drivers\CMSIS\Device\ST\STM32F0xx\Include\system_stm32f0xx.h)(0x6ADA1B9B)
